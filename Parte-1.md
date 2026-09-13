@@ -52,3 +52,36 @@ Dando una nueva submascara de 255.255.255.240 (0/28) con bit incremental de 16. 
 Finalmente el ultimo escenario identificamos la IP 97.110.80+X.0/24. Dandonos como resultado la que vamos a usar para este experimento: 
 
 > 97.110.85.0/24
+
+
+***
+
+# Acta 1: Definición
+
+**Fecha**: 10 Septiembre 2026
+
+**Lugar**: Campus universidad de la Sabana 
+
+** Personas Implicadas **
+
+1. Juan David Ortiz Rendon
+2. Luis Felipe Bonilla Patino
+3. Juan Esteban Bustos Marin
+
+**Objetivo del día**
+
+Comprender y leer atentamente el laboratorio. Identificar esos primeros aspectos generales como las configuración de submascaras para los requerimientos de host y finalmente familiarizarnos con la topología.
+
+**Registro de actividades**
+
+1. **Analizando los contenidos:** Acá nos sentamos a revisar de manera continua y crítica que requería este laboratorio y que conocimientos previos teníamos que tener para realizarlo. 
+
+**Hora:** 11:00AM - 12:00PM+
+
+**Estado:** Finalizado
+
+2. **Realización de ecuaciones y VLSM:** Acá identificamos cuáles eran las direcciones IP y que requerimientos de host nos estaban pidiendo para cumplir con las condiciones del laboratorio.
+
+**Hora:** 2:00PM - 3:00PM
+
+**Estado:** Finalizado 
