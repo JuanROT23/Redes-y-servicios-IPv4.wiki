@@ -25,4 +25,10 @@ Ahora que ya sabemos la submascara lo que vamos a hacer es modificarla para que 
 > VLANs: 35 y 80 = 1022 => 1111111110 (10 bits)
 
 > VLANs: 40 y 99 = 254 => 11111110 (8 bits)
+
+Como para este caso ambos grupos de VLANs requieren de cantidad de host requeridos vamos a tener que reservar 0's de derecha a izquierda en cada[1]:
+
+> 255.255.0.0 => 11111111.11111111.11111111.11000000 (Acá reservamos lo bits para el primer el grupo de VLANs con 1022 host requeridos). Dando una nueva submarcada de 255.255.255.192 con un bit incremental de 64 bits. Esto nos da un total de 1024 número de subredes y un total de 62 IP's disponibles. 
+
+> 255.255.0.0 => 11111111.11111111.11111111.00000000 (Acá reservamos lo bits para el primer el grupo de VLANs con 254 host requeridos). Dando una nueva submascara de 255.255.255.0 con bit incremental de de 1 bit. Esto nos da un total de 256 número de subredes y un total de 254 IP's disponibles.
   
