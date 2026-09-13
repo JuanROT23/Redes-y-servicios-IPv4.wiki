@@ -47,6 +47,8 @@ Dando una nueva submascara de 255.255.255.240 (0/28) con bit incremental de 16. 
 
 ***
 
+<img width="647" height="264" alt="Screenshot 2026-09-13 at 2 35 09 PM" src="https://github.com/user-attachments/assets/84d94873-c540-48ff-abd3-cf4112ceac89" />
+
 Finalmente el ultimo escenario identificamos la IP 97.110.80+X.0/24. Dandonos como resultado la que vamos a usar para este experimento: 
 
 > 97.110.85.0/24
