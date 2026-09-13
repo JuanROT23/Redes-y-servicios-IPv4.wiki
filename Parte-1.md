@@ -8,7 +8,7 @@ Para este primer apartado vamos a identificar 2 cosas cruciales:
 2. Identificación de elementos
 3. Escenarios de la topología
 
-## Subneto de VLANs
+## Subneto de VLANs Y host requeridos
 
 <img width="748" height="372" alt="Screenshot 2026-09-13 at 1 55 41 PM" src="https://github.com/user-attachments/assets/ba3f317d-b355-402e-bc74-1fc9f5ae2fee" />
 
