@@ -43,3 +43,10 @@ Para este segundo caso ya manejamos es un red empresarial con servidores pero aÃ
 
 > 255.255.254.0 => 10 = 10100 (5 bits) => 11111111.11111111.11111111.11110000 (acÃ¡ reservamos los bits para los 10 host requeridos).
 Dando una nueva submascara de 255.255.255.240 (0/28) con bit incremental de 16. Esto nos da un total de 32 subredes con un total de 14 IP's disponibles. 
+
+
+***
+
+Finalmente el ultimo escenario identificamos la IP 97.110.80+X.0/24. Dandonos como resultado la que vamos a usar para este experimento: 
+
+> 97.110.85.0/24
