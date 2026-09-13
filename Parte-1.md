@@ -23,5 +23,6 @@ Para este primer acercamiento no hemos hecho nada con las submascaras para el su
 Ahora que ya sabemos la submascara lo que vamos a hacer es modificarla para que cada grupo de VLANs puedan cumplir con el requerimiento de host necesarios por el problema: 
 
 > VLANs: 35 y 80 = 1022 => 1111111110 (10 bits)
+
 > VLANs: 40 y 99 = 254 => 11111110 (8 bits)
   
