@@ -76,7 +76,7 @@ Comprender y leer atentamente el laboratorio. Identificar esos primeros aspectos
 
 1. **Analizando los contenidos:** Acá nos sentamos a revisar de manera continua y crítica que requería este laboratorio y que conocimientos previos teníamos que tener para realizarlo. 
 
-**Hora:** 11:00AM - 12:00PM+
+**Hora:** 11:00AM - 12:00PM
 
 **Estado:** Finalizado
 
@@ -85,3 +85,20 @@ Comprender y leer atentamente el laboratorio. Identificar esos primeros aspectos
 **Hora:** 2:00PM - 3:00PM
 
 **Estado:** Finalizado 
+
+### Decisiones tomadas: 
+
+**Decisión 1:** Subneteo para requerimientos del host
+
+> Justificación: Para este primer acercamiento sabíamos que teníamos que cumplir con unos requerimientos para los host, identificamos las redes, sus respectivas subredes y realizamos el respectivo proceso de subneteo visto en clase, esto para cumplir con el requerimiento del laboratorio y expandir nuestro conocimiento frente a subnetio y configuración de redes.
+
+### Pendientes: 
+
+1. Configuración de VLANs
+2. Configuración de protocolos
+3. Pruebas técnicas de funcionamiento
+
+### Validación revisión
+
+Juan David Ortiz Rendon
+
