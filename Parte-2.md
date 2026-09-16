@@ -30,3 +30,6 @@ De aquí para adelante nos a interconectar cada dispositivo mediante el patch pa
 ## Configuracion Vlans
 
 <img width="536" height="298" alt="image" src="https://github.com/user-attachments/assets/88dc3077-0adc-43a6-8d12-adb4e13a8668" /> 
+
+<img width="673" height="291" alt="image" src="https://github.com/user-attachments/assets/4dd84fb0-cd64-4748-bd1b-fc3e6654529b" />
+
