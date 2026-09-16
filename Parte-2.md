@@ -16,6 +16,7 @@ Como podemos observar se hicieron todas las conexiones, aunque para este caso so
 
 Para este caso todos los dispositivos están conectados al patch panel B para generar el manera adecuado del cableado dentro de la sala de redes como se puede evidenciar en la foto.
 
-<img width="2560" height="1440" alt="Screenshot 2026-09-15 at 7 47 39 PM" src="https://github.com/user-attachments/assets/738ff8d7-a903-4909-ad3b-a4d49c012381" />
+<img width="721" height="913" alt="Screenshot 2026-09-15 at 7 53 18 PM" src="https://github.com/user-attachments/assets/cd9f940e-714a-4ee5-95cf-35ce17d54a86" />
+
 
 De aquí para adelante nos a interconectar cada dispositivo mediante el patch panel de interconexión, organizando también los dispositivos por racks. 
