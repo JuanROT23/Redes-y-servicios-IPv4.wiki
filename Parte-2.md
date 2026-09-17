@@ -44,13 +44,21 @@ Y con el comando "show vlan brief" se observa que se crean las Vlans
 <img width="723" height="277" alt="image" src="https://github.com/user-attachments/assets/3d2d6858-172d-475a-a784-c96ae24a935c" />
 
 
-Asignar Puertos de Acceso en SW2_Intranet
+2. Asignar Puertos de Acceso en:
+
+SW2_Intranet
 
 <img width="678" height="247" alt="image" src="https://github.com/user-attachments/assets/be21fb63-c17a-4ac5-b015-b957cbee5c7f" />
 
-Asignar Puertos de Acceso en SW3_Intranet
+SW3_Intranet
 
 <img width="677" height="262" alt="image" src="https://github.com/user-attachments/assets/fed25dd1-76da-41f9-9b4b-0a6f2c7025fc" />
+
+3. Configurar enlaces truncales:
+
+En SW2_intranet
+<img width="950" height="427" alt="image" src="https://github.com/user-attachments/assets/5a482491-8516-4603-a735-f5c7340f1ef5" />
+
 
 
 ***
