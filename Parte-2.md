@@ -52,6 +52,10 @@ Finalmente nos quedaría interconectado todo el sistema de la siguiente manera:
 
 Comprender y aplicar conocimientos de cableado estructural, generando la práctica a la hora de la aplicación en el caso del laboratorio y dominar el cableado de nuestra sala de redes.
 
+**Actividades realizadas**
+
+1. Comprender el cableado: Se hice una recapitulación de los conceptos previos vistos en clase y una lluvia de ideas de las practicas que se hicieron en compañía del profesor. Adicionalmente se hizo la practica aplicando lo charlado previamente en nuestro archivo del laboratorio. 
+
 
 
 
