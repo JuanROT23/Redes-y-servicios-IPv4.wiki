@@ -39,6 +39,7 @@ Asignar Puertos de Acceso en SW2_Intranet
 
 Asignar Puertos de Acceso en SW3_Intranet
 
+<img width="677" height="262" alt="image" src="https://github.com/user-attachments/assets/fed25dd1-76da-41f9-9b4b-0a6f2c7025fc" />
 
 
 ***
