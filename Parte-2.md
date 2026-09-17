@@ -22,3 +22,8 @@ Para este caso todos los dispositivos están conectados al patch panel B para ge
 De aquí para adelante nos dedicamos a interconectar cada dispositivo mediante el patch panel de interconexión, organizando también los dispositivos por racks. Interconectando cada rack de la siguiente manera: 
 
 <img width="2500" height="309" alt="Screenshot 2026-09-16 at 7 34 42 PM" src="https://github.com/user-attachments/assets/0f86f92f-a060-4e88-9510-b2e3bb7ab4f1" />
+
+Finalmente nos quedaría interconectado todo el sistema de la siguiente manera: 
+
+<img width="1996" height="1118" alt="Screenshot 2026-09-16 at 7 36 46 PM" src="https://github.com/user-attachments/assets/af2879e5-761d-4b4f-9bc1-bca109e8f256" />
+
