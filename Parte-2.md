@@ -60,7 +60,9 @@ Comprender y aplicar conocimientos de cableado estructural, generando la prácti
 
 **Estado:** Finalizado
 
-****
+**Validación revisión**
+
+Luis Felipe Bonilla Patino
 
 # Acta 2.1
 
