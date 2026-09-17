@@ -38,5 +38,16 @@ Finalmente nos quedaría interconectado todo el sistema de la siguiente manera:
 
 # Acta 2: Realización
 
+**Fecha:** 14 de Septiembre 2026
+
+**Lugar:** Campus Universidad de la Sabana
+
+** Personas implicadas **
+
+1. Juan Esteban Bustos 
+2. Juan David Ortiz Rendon
+3. Luis Felipe Bonilla Patino
+
+
 
 
