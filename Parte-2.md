@@ -33,6 +33,10 @@ Finalmente nos quedaría interconectado todo el sistema de la siguiente manera:
 
 ## Configuración de VLANs
 
+Asignar Puertos de Acceso en SW2_Intranet
+
+<img width="678" height="247" alt="image" src="https://github.com/user-attachments/assets/be21fb63-c17a-4ac5-b015-b957cbee5c7f" />
+
 
 ***
 
