@@ -36,7 +36,7 @@ Finalmente nos quedaría interconectado todo el sistema de la siguiente manera:
 
 ***
 
-# Acta 2: Realización
+# Acta 2.0: Realización
 
 **Fecha:** 14 de Septiembre 2026
 
@@ -55,6 +55,13 @@ Comprender y aplicar conocimientos de cableado estructural, generando la prácti
 **Actividades realizadas**
 
 1. Comprender el cableado: Se hice una recapitulación de los conceptos previos vistos en clase y una lluvia de ideas de las practicas que se hicieron en compañía del profesor. Adicionalmente se hizo la practica aplicando lo charlado previamente en nuestro archivo del laboratorio. 
+
+**Hora:** 11:10AM - 12:20PM
+
+**Estado:** Finalizado
+
+# Acta 2.1
+
 
 
 
