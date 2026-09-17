@@ -4,7 +4,7 @@ Para esta segunda parte nos centramos en dos cosas en especifico. La primera ten
 
 
 ***
-## Parte de conexiones
+## Conexiones
 
 Para este apartado implementamos todos los elementos de la topología y dentro del salón en el que se esta manejando todo el cableado estructurado. 
 
@@ -26,4 +26,15 @@ De aquí para adelante nos dedicamos a interconectar cada dispositivo mediante e
 Finalmente nos quedaría interconectado todo el sistema de la siguiente manera: 
 
 <img width="1800" height="800" alt="Screenshot 2026-09-16 at 7 36 46 PM" src="https://github.com/user-attachments/assets/af2879e5-761d-4b4f-9bc1-bca109e8f256" />
+
+
+***
+
+
+## Configuración de VLANs
+
+
+***
+
+### Acta 2:
 
