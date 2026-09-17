@@ -36,5 +36,7 @@ Finalmente nos quedaría interconectado todo el sistema de la siguiente manera:
 
 ***
 
-### Acta 2:
+# Acta 2: Realización
+
+
 
