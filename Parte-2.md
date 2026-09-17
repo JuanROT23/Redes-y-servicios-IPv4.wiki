@@ -33,6 +33,17 @@ Finalmente nos quedaría interconectado todo el sistema de la siguiente manera:
 
 ## Configuración de VLANs
 
+1. Configurar y crear las VLANs:
+
+En los 3 Switches se pone
+
+<img width="692" height="592" alt="image" src="https://github.com/user-attachments/assets/cfe07daa-5f24-4876-bbec-e801207bebc8" />
+
+Y con el comando "show vlan brief" se observa que se crean las Vlans
+
+<img width="723" height="277" alt="image" src="https://github.com/user-attachments/assets/3d2d6858-172d-475a-a784-c96ae24a935c" />
+
+
 Asignar Puertos de Acceso en SW2_Intranet
 
 <img width="678" height="247" alt="image" src="https://github.com/user-attachments/assets/be21fb63-c17a-4ac5-b015-b957cbee5c7f" />
