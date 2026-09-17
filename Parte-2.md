@@ -48,6 +48,11 @@ Finalmente nos quedaría interconectado todo el sistema de la siguiente manera:
 2. Juan David Ortiz Rendon
 3. Luis Felipe Bonilla Patino
 
+**Objetivo del día**
+
+Comprender y aplicar conocimientos de cableado estructural, generando la práctica a la hora de la aplicación en el caso del laboratorio y dominar el cableado de nuestra sala de redes.
+
+
 
 
 
