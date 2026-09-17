@@ -36,7 +36,9 @@ Finalmente nos quedaría interconectado todo el sistema de la siguiente manera:
 
 ***
 
-# Acta 2.0: Realización
+# Acta 2: Realización
+
+### Acta 2.0
 
 **Fecha:** 14 de Septiembre 2026
 
@@ -64,7 +66,7 @@ Comprender y aplicar conocimientos de cableado estructural, generando la prácti
 
 Luis Felipe Bonilla Patino
 
-# Acta 2.1
+### Acta 2.1
 
 
 
