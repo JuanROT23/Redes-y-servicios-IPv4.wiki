@@ -60,6 +60,8 @@ Comprender y aplicar conocimientos de cableado estructural, generando la prácti
 
 **Estado:** Finalizado
 
+****
+
 # Acta 2.1
 
 
