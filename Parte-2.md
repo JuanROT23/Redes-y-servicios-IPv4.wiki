@@ -56,8 +56,12 @@ SW3_Intranet
 
 3. Configurar enlaces truncales:
 
-En SW2_intranet
+Se hace en todos los switches
+
 <img width="950" height="427" alt="image" src="https://github.com/user-attachments/assets/5a482491-8516-4603-a735-f5c7340f1ef5" />
+
+sale:
+<img width="605" height="248" alt="image" src="https://github.com/user-attachments/assets/6361fffc-9e87-4394-9836-f2b675ae7b5a" />
 
 
 
