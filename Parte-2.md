@@ -277,7 +277,21 @@ Acá prendimos el servicio.
 
 Y acá modificamos la información en pantalla.
 
- 
+
+### Configuración WLC
+
+Para este paso final vamos a configurar el controllador que nos va a ayudar a que nuestros dispositivos de red inalambricos tengan acceso a internet y puedan navegor como cualquier otro dispositivo. 
+
+<img width="767" height="629" alt="image" src="https://github.com/user-attachments/assets/9fba05d9-7c19-4e12-99e1-0cfb11459930" />
+
+Aquí en esta primera imgane podemos identificar la configuración base de nuestro controlador, definimos los parametros básicos del sistema como por ejemplo el nombre del equipo. 
+
+<img width="2130" height="1154" alt="image" src="https://github.com/user-attachments/assets/8e8a6a8f-f93f-4b0e-8aa7-fc21954f0c70" />
+
+Aquí es donde configuramos las interfaces virtuales, donde podemos visualisar las redes lógicas mapeadas en el controlador, como la son la 99 (172.21.9.2), la 80(172.21.4.3)
+
+<img width="761" height="825" alt="image" src="https://github.com/user-attachments/assets/167c822d-1268-435a-b99a-1c6aefb94fde" />
+
 
 
 ***
