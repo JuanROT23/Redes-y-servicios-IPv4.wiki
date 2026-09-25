@@ -16,7 +16,18 @@ Se tomó como ejemplo el PC2: Pudimos observar que las asignaciones en los nodos
 
 <img width="686" height="505" alt="image" src="https://github.com/user-attachments/assets/e3c1c858-d480-4c67-b93d-7e5edb6b92cc" />
 
-En los Switches las direcciones IP aparecen como "unassigned" ya que son puertos de capa 2, simplemente estos transportan las tramas dentro de sus VLANs. Además, se muestra que los primeros puertos (6 puertos) tienen cables conectados por lo que físicamente esto esta bien. Por último cuando se muestra el estado "up/up" con la dirección IP `172.21.9.4` nos dice que la VLAN 99 esta activa por medio de los enlaces troncales y que el Switch ya es accesible dentro de la red local.
+Se tomo como ejemplo el Switch 3 (SW3) Y R_SOHO: En los Switches las direcciones IP aparecen como "unassigned" ya que son puertos de capa 2, simplemente estos transportan las tramas dentro de sus VLANs. Además, se muestra que los primeros puertos (6 puertos) tienen cables conectados por lo que físicamente esto esta bien. Por último cuando se muestra el estado "up/up" con la dirección IP `172.21.9.4` nos dice que la VLAN 99 esta activa por medio de los enlaces troncales y que el Switch ya es accesible dentro de la red local.
+
+<img width="675" height="210" alt="image" src="https://github.com/user-attachments/assets/e214c877-e36a-47db-b165-67ba73f4589e" />
+
+En el Router se puede observar como las direcciones fueron asignadas y sus interfaces de capa 3 están activas en los estados "Status" y "Protocol"
+
+<img width="680" height="237" alt="image" src="https://github.com/user-attachments/assets/8e9dc24e-18e7-4f5d-a396-91768046db60" />
+
+
+
+
+
 
 
 
