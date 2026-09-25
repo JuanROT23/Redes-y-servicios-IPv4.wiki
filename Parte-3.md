@@ -37,6 +37,18 @@ Para ello, en los switches utilizamos el comando `show vlan brief`
 Tomamos como ejemplo el Switch 3 (SW3): Aquí validamos que las 4 VLANs han sido creadas y que están activas en el switch. Además, podemos ver como los puertos de acceso (Fa0/3 y Fa0/6) fueron asignados a sus VLANs según lo que esté conectado, y las interfaces de interconexión (Fa0/1 y Fa0/2) y la Vlan 99 no aparecen porque son los enlaces troncales.
 
 
+***
+
+### **3. Verificación de enlaces troncales (Trunks):**
+
+Aqui queremos validar que las
+
+
+
+***
+
+4. Verificación de Conectividad Intra-VLAN e Inter-VLAN:
+
 
 
 
