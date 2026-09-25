@@ -6,6 +6,17 @@ Parte 3: Pruebas y verificaciones técnicas
 
 ### **1. Verificación de la asignación de direcciones IP y máscaras:**
 
-Aquí queremos comprobar que los nodos terminales (los computadores, el Smartphone, la tablet y la laptop) y los servidores se le haya sido asignado correctamente su dirección IP, default gateway, mascara de subred y servidor DNS siguiendo el Subneteo realizado.
+Aquí queremos comprobar que los nodos terminales (los computadores, el Smartphone, la tablet y la laptop) y los servidores se le haya sido asignado correctamente su dirección IP, default gateway, mascara de subred, servidor DHCP y servidor DNS siguiendo el Subneteo realizado.
 
 Para ello, en los PCs, laptop y servidores se usará el comando `ipconfig /all`, y para los routers y switches desde CLI se usa `show ip interface brief`.
+
+<img width="635" height="417" alt="image" src="https://github.com/user-attachments/assets/cadf58ef-6f86-4d6b-960f-aa17c3a8fcb6" />
+
+Se puede observar que las asignaciones en los nodos terminales se realizaron con éxito.
+
+<img width="686" height="505" alt="image" src="https://github.com/user-attachments/assets/e3c1c858-d480-4c67-b93d-7e5edb6b92cc" />
+
+En los Switches las direcciones IP aparecen como "unassigned" ya que son puertos de capa 2, simplemente estos transportan las tramas dentro de sus VLANs. Además, se muestra que los primeros puertos (6 puertos) tienen cables conectados por lo que físicamente esto esta bien. Por último cuando se muestra el estado "up/up" con la dirección IP `172.21.9.4` nos dice que la VLAN 99 esta activa por medio de los enlaces troncales y que el Switch ya es accesible dentro de la red local.
+
+
+
