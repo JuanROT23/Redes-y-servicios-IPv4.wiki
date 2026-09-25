@@ -32,6 +32,9 @@ Aquí lo que queremos validar es que efectivamente las VLANSs 35 (Guest), 80 (In
 
 Para ello, en los switches utilizamos el comando `show vlan brief`
 
+<img width="632" height="300" alt="image" src="https://github.com/user-attachments/assets/587edd8f-a978-4eca-91a5-2c2df2e0792d" />
+
+Tomamos como ejemplo el Switch 3 (SW3): Aquí validamos que las 4 VLANs han sido creadas y que están activas en el switch. Además, podemos ver como los puertos de acceso (Fa0/3 y Fa0/6) fueron asignados a sus VLANs según lo que esté conectado, y las interfaces de interconexión (Fa0/1 y Fa0/2) y la Vlan 99 no aparecen porque son los enlaces troncales.
 
 
 
