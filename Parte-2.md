@@ -261,7 +261,7 @@ El servidor recibe la aceptación y registra en su tabla para que el nuevo dispo
 
 Este es un protocolo de la capa de aplicación encargado de mapear o traducir el nombre de dominio que utilizamos en nuestra aplicación [9]. Este lo configuramos en la parte de servicios del servidor DNS, aclarando la dirección y el nombre que utilizamos.
 
-<img width="1386" height="1182" alt="image" src="https://github.com/user-attachments/assets/ce147ac2-6859-4331-b172-f79b1dafe654" />
+<img width="1386" height="800" alt="image" src="https://github.com/user-attachments/assets/ce147ac2-6859-4331-b172-f79b1dafe654" />
  
 
 
