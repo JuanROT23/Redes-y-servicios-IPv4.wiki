@@ -71,7 +71,9 @@ Haremos ping con la IP de un host de otra VLAN. Para ello tomaremos la PC1 y hac
 <img width="487" height="230" alt="image" src="https://github.com/user-attachments/assets/b621b043-4ea2-4b32-ba02-b014fdc31def" />
 
 
-**### 5. Verificación protocolo STP:**
+***
+
+**## 5. Verificación protocolo STP:**
 
 Acá hay que validar que el STP esté activo para poder prevenir bucles de capa 2, es decir, en la conexión entre los switches. Además, queremos verificar cual fue el switch elegido para ser el "Puente Raíz". Usaremos el comando `show spanning-tree` sobre el switch 3.
 
@@ -80,6 +82,12 @@ Acá hay que validar que el STP esté activo para poder prevenir bucles de capa 
 Confirmamos que el STP opera correctamente por cada VLAN en el switch y así prevenir bucles en la topología. Con la salida, podemos identificar la prioridad del switch.
 
 Además, identificamos el dispositivo puente raíz asignando Fa0/1 con ese rol y la interfaz Fa0/2 el rol de puerto designado. Así, los dos puertos estarán en estado "Forwarding" sin bloquear el tráfico.
+
+
+***
+
+6. Verificación de acceso remoto VTY:
+
 
 
 
