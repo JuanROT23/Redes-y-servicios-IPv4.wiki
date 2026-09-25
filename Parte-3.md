@@ -1,4 +1,4 @@
-Parte 3: Pruebas y verificaciones técnicas
+## Parte 3: Pruebas y verificaciones técnicas
 
 
 ***
@@ -47,13 +47,14 @@ Aqui queremos validar que las
 
 ***
 
-4. Verificación de Conectividad Intra-VLAN e Inter-VLAN:
+### **4. Verificación de Conectividad Intra-VLAN e Inter-VLAN:**
 
 Acá validamos que los equipos de la misma VLAN se comuniquen entre si, que lleguen a su default gateway, y que los equipos de diferentes VLANs se comuniquen utilizando enrutamiento "inter-VLAN" en el router R_SOHO.
 
 Utilizaremos el comando `Ping` según la prueba que se vaya a realizar
 
-## Para la Misma VLAN: Se hace ping con la IP de un Host de la misma VLAN
+### Para la Misma VLAN: 
+Se hace ping con la IP de un Host de la misma VLAN
 
 
 
