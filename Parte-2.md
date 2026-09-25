@@ -43,25 +43,43 @@ Para este primer acercamiento de configuración simplificamos el proceso de expl
 
 > enable
 
+Acá pasamos del modo privilegiado de las configuraciones para tener más control y accesibilidad sobre los procesos que haremos a continuación.
+
 > configure terminal
+
+Acá pasamos al modo de configuración global, esto para hacer procesos que van a afectar a todo el dispositivo.
 
 > hostname SW1_Intranet
 
-> enable secret class}
+Le asignamos su respectivo nombre al switch (he decir que este proceso lo repetimos varias veces para los diferentes switches en la topología, pero en este caso en concreto para la explicación solo estamos tomando el SW1).
+
+> enable secret class
+
+Con este comando pudimos asignarle una contraseña para proteger el ingreso al modo privilegiado.
 
 > line console 0
 
+Acá ingresamos al modo de configuración de la línea física de consola.
+
 > password cisco
+
+Definimos su respectiva clave.
 
 > login
 
+Solicita la contraseña definida previamente al momento de intentar acceder por consola.
+
 > line vty 0 15
+
+Acá accedemos al modo de configuración de las lineas virtuales, habilitando hasta 16 seciones simultaneas de acceso remoto
 
 > password cisco
 
 > login
 
 > exit
+
+Para estos ultimos son conceptos que vimos anteriormente por lo que solo quedaría repetir el proceso
 
 
 
