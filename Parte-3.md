@@ -53,17 +53,17 @@ Acá validamos que los equipos de la misma VLAN se comuniquen entre si, que lleg
 
 Utilizaremos el comando `Ping` según la prueba que se vaya a realizar
 
-# Para la Misma VLAN: 
+### Para la Misma VLAN: 
 Se hace ping con la IP de un Host de la misma VLAN. Para ello entramos al command Prompt de la PC1 y hacemos ping con la PC3 (172.21.0.11) ya que se encuentran en la misma VLAN
 
 <img width="460" height="207" alt="image" src="https://github.com/user-attachments/assets/c49b5343-259b-4c28-93d1-eeaac4dac14a" />
 
-# Para el Gateway: 
+### Para el Gateway: 
 Tomaremos la PC1 y haremos ping con su puerta de enlace (172.21.0.1)
 
 <img width="461" height="225" alt="image" src="https://github.com/user-attachments/assets/d662d9ab-f985-4c0b-8f9a-78c1907ba31a" />
  
-# Para otra VLAN: 
+### Para otra VLAN: 
 Haremos ping con la IP de un host de otra VLAN. Para ello tomaremos la PC1 y hacemos ping con la dirección del PC2 el cual pertenece a otra VLAN. Con esto confirmamos que a pesar de que ambas pertenecen a VLANs distintas, con el enrutamiento Inter-VLAN pueden comunicarse.
 
 <img width="487" height="230" alt="image" src="https://github.com/user-attachments/assets/b621b043-4ea2-4b32-ba02-b014fdc31def" />
