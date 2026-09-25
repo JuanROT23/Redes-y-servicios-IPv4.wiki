@@ -41,9 +41,11 @@ Tomamos como ejemplo el Switch 3 (SW3): Aquí validamos que las 4 VLANs han sido
 
 ### **3. Verificación de enlaces troncales (Trunks):**
 
-Aqui queremos validar que las 
+Aqui queremos validar que las interfaces inter-switch y la conexión con R_SOHO operen en modo troncal y que compartan la VLAN 99. Usaremos el comando `show interfaces trunk` en el switch 3 como ejemplo.
 
+<img width="566" height="287" alt="image" src="https://github.com/user-attachments/assets/8ce87425-c633-46b4-93b7-1a56aed01ad4" />
 
+Con esto confirmamos que los enlaces troncales operan muy bien. Las interfaces Fa0/1 y Fa0/2 esta configuradas como troncales bajo el estándar IEE 802.1Q y se transmiten tramas de las VLANs.
 
 ***
 
@@ -68,6 +70,16 @@ Haremos ping con la IP de un host de otra VLAN. Para ello tomaremos la PC1 y hac
 
 <img width="487" height="230" alt="image" src="https://github.com/user-attachments/assets/b621b043-4ea2-4b32-ba02-b014fdc31def" />
 
+
+**### 5. Verificación protocolo STP:**
+
+Acá hay que validar que el STP esté activo para poder prevenir bucles de capa 2, es decir, en la conexión entre los switches. Además, queremos verificar cual fue el switch elegido para ser el "Puente Raíz". Usaremos el comando `show spanning-tree` sobre el switch 3.
+
+<img width="621" height="446" alt="image" src="https://github.com/user-attachments/assets/58288bc3-e553-46b5-9dab-e245bb4956aa" />
+
+Confirmamos que el STP opera correctamente por cada VLAN en el switch y así prevenir bucles en la topología. Con la salida, podemos identificar la prioridad del switch.
+
+Además, identificamos el dispositivo puente raíz asignando Fa0/1 con ese rol y la interfaz Fa0/2 el rol de puerto designado. Así, los dos puertos estarán en estado "Forwarding" sin bloquear el tráfico.
 
 
 
