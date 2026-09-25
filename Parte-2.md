@@ -364,6 +364,7 @@ Realizar la confirguración de los routers y hacer la respectiva validación
 
 Luis Felipe Bonilla Patino
 
+## Uso de IA:
 
 
 
