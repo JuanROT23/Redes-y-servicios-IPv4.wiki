@@ -31,7 +31,7 @@ Finalmente nos quedaría interconectado todo el sistema de la siguiente manera:
 ***
 
 
-## Configuración de switches: 
+## Configuración de dispositivos dentro de la topología: 
 
 En esta segunda parte vamos describir el proceso de configuración aplicado a los switches de nuestra red Soho (SW1_Intranet, SW2_Intranet y SW3_Intranet). Veresmos el proceso de configuración segmentado por 2 partes, switches (el checklist propuesto por el profesor) y las VLANs.
 
@@ -79,7 +79,84 @@ Acá accedemos al modo de configuración de las lineas virtuales, habilitando ha
 
 > exit
 
-Para estos ultimos son conceptos que vimos anteriormente por lo que solo quedaría repetir el proceso
+Para estos ultimos son conceptos que vimos anteriormente por lo que solo quedaría repetir el proceso. Finalmente se regresa un nivel anterior en la jerarquía de configuración
+
+### Creación y segementación de las VLANs
+
+En este apartado digitamos los comandos necesarios para la configuración y creación de nuestras VLANs previamente identificadas. 
+
+> vlan 35 
+
+Acá lo que hacemos es crear directamente la red de área local en la base de datos del switch
+
+> name Guest
+
+Y acá le asigmanos su respectivo nombre
+
+Este proceso lo realizamos para todas las VLANs requeridas
+
+### Configuración de IP de administrador y salida 
+
+A continuación veremos en una pequeña fracción lo que se hizo para la configuración de IPs, variando según el switch (he de rescatar que la información completa de enrutamiento la tendrán al final de este apartado para que puedan validar las direcciones asignadas).
+
+> interface vlan 99
+
+Aqui accedemos a la interfaz virtual del switch, para la VLAN 99 asignada en esta topología como la de administración.
+
+> ip address 172.21.9.3 255.255.255.0
+
+Asignamos una dirección IP para la interfaz virtual de switch.
+
+> no shutdown
+
+Habilitamos administrativamente la interfaz.
+
+> exit
+
+Bajamos un nivel de jerarquía
+
+> ip default-gateway 172.21.9.1
+
+Definimos la IP del router que actua como la puerta predeterminada.
+
+### Configuración de puertos de acceso
+
+> interface range FastEthernet 0/10 - 15
+
+Seleccionamos un rango de interfaces físicas para aplicarle a la misma configuración.
+
+> switchport mode access
+
+Configuramos el puerto en modo de acceso, esto ya que solo pertenecerá a una única VLAN y enviará tramas Ethernet estándar (sin etiquetar) hacia los dispositivos finales (PCs, teléfonos, impresoras, etc).
+
+> switchport access vlan 35
+
+Vinculamos los puertos seleccionados a la VLAN de "Guest", esto para aislar su tráfico en ese dominio broadcast.
+
+### Configuración de puertos troncales:
+
+> interface range FastEthernet 0/1 - 3, GigabitEthernet 0/1
+
+Aqui lo que hacemos es seleccionar los puertos de interconexión con el Router, el WLC y los demás switches.
+
+> switchport mode trunk
+
+Definimos las conexión como truncal, esto para poder manejar por el mismo medio físico el tráfico de las diferentes VLANs que tenemos en nuestra topología mediante el uso de etiquetas para identificar de donde viene cada VLAN
+
+> switchport trunk native vlan 99
+
+Se define la VLAN 99 como una VLAN nativa, por lo que el tráfico de su información no va a llegar con etiqueta de VLAN (esto por ser la de administración)
+
+> exit
+
+Bajamos un nivel jerarquico 
+
+> copy running-config startup-config
+
+En este paso final lo que hacemos es asegurarnos que a la hora de apagar o reiniciar los cambios no se pierdan, pasando la información de la memoria volátil a la memoria no volátil
+
+
+
 
 
 
