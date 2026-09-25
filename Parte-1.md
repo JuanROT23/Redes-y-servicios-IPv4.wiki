@@ -102,3 +102,5 @@ Comprender y leer atentamente el laboratorio. Identificar esos primeros aspectos
 
 Juan David Ortiz Rendon
 
+# Uso de IA:
+
