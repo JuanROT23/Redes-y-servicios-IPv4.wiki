@@ -235,7 +235,9 @@ En este caso la razón directa por la cual encontramos OSPF la mejor opción es 
 
 <img width="697" height="738" alt="image" src="https://github.com/user-attachments/assets/9386213b-a230-49f4-a256-6ada052b2ac6" />
 
-En esta imagen podemos observar como se activa el proceso de DHCP que se basa en el proceso DORA[8]
+En esta imagen podemos observar como se activa el proceso de DHCP que se basa en el proceso DORA[8]. En este caso nosotros solo tuvimos que asignarle una dirección IP y activar los servicios, definiendo cada VLAN con su mascara según el subneteo previamente realizado y el inicio de la dirección IP.
+
+Cómo funciona?  
 
 **D:** Discover 
 
@@ -252,6 +254,8 @@ El dispositivo nuevo acepta la oferta dada por el servidor DHCP
 **A:** Acknowledgment
 
 El servidor recibe la aceptación y registra en su tabla para que el nuevo dispositivo tenga acceso a la dirección IP
+
+
 
 
 ***
