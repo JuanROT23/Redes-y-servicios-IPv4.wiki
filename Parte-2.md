@@ -35,7 +35,7 @@ Finalmente nos quedaría interconectado todo el sistema de la siguiente manera:
 
 En esta segunda parte vamos describir el proceso de configuración aplicado a los switches de nuestra red Soho (SW1_Intranet, SW2_Intranet y SW3_Intranet). Veresmos el proceso de configuración segmentado por 2 partes, switches (el checklist propuesto por el profesor) y las VLANs.
 
-<img width="1381" height="898" alt="image" src="https://github.com/user-attachments/assets/3239254a-413a-4dcd-a77d-a466aedc833c" />
+<img width="1381" height="598" alt="image" src="https://github.com/user-attachments/assets/3239254a-413a-4dcd-a77d-a466aedc833c" />
 
 ### Configuraciones base:
 
