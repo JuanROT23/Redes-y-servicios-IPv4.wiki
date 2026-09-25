@@ -104,3 +104,14 @@ Juan David Ortiz Rendon
 
 # Uso de IA:
 
+Para este primer acercamiento de nuestro laboratorio no tuvimos que hacer uso de IA ya que el subneteo visto en clase nos sirvio para realizar este proceso. Simplemente se realizo una validación.
+
+**Mensaje:**
+
+>
+
+**Respuesta:**
+
+>  
+
+
