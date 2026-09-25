@@ -231,6 +231,12 @@ Ahora es importante aclarar, por qué utilizamos OSPF?
 
 En este caso la razón directa por la cual encontramos OSPF la mejor opción es porque es un estándar abierto multiproveedor que utiliza un algoritmo de estado de enlace (Dijkstra) para calcular la ruta de menor costo basándose en el ancho de banda, lo que garantiza una rápida convergencia sin bucles de enrutamiento y una excelente escalabilidad jerárquica por áreas que optimiza el consumo de CPU y memoria en los routers al propagar cambios en la red[7].
 
+###Configuración DNS Server y DHCP 
+
+<img width="697" height="738" alt="image" src="https://github.com/user-attachments/assets/9386213b-a230-49f4-a256-6ada052b2ac6" />
+
+
+
 ***
 
 # Acta 2: Realización
