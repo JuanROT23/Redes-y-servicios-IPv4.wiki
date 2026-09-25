@@ -42,18 +42,27 @@ En esta segunda parte vamos describir el proceso de configuración aplicado a lo
 Para este primer acercamiento de configuración simplificamos el proceso de explicación en los comandos que más utilizamos para no repetir imagenes siempre, por lo que a continuación les mostramos los comandos utilizados: 
 
 > enable
-configure terminal
-hostname SW1_Intranet
-enable secret class
-line console 0
- password cisco
- login
-line vty 0 15
- password cisco
- login
-exit
 
-> 
+> configure terminal
+
+> hostname SW1_Intranet
+
+> enable secret class}
+
+> line console 0
+
+> password cisco
+
+> login
+
+> line vty 0 15
+
+> password cisco
+
+> login
+
+> exit
+
 
 
 ***
