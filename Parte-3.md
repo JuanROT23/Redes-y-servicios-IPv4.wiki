@@ -64,7 +64,10 @@ Tomaremos la PC1 y haremos ping con su puerta de enlace (172.21.0.1)
 <img width="461" height="225" alt="image" src="https://github.com/user-attachments/assets/d662d9ab-f985-4c0b-8f9a-78c1907ba31a" />
  
 ## Para otra VLAN: 
-Haremos ping con la IP de un host de otra VLAN. Para ello tomaremos la PC1 y hacemos ping con la dirección del PC2 el cual pertenece a otra VLAN
+Haremos ping con la IP de un host de otra VLAN. Para ello tomaremos la PC1 y hacemos ping con la dirección del PC2 el cual pertenece a otra VLAN. Con esto confirmamos que a pesar de que ambas pertenecen a VLANs distintas, con el enrutamiento Inter-VLAN pueden comunicarse.
+
+<img width="487" height="230" alt="image" src="https://github.com/user-attachments/assets/b621b043-4ea2-4b32-ba02-b014fdc31def" />
+
 
 
 
