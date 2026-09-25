@@ -205,7 +205,7 @@ Definimos una Lista de Control de Acceso que identifica todo el bloque de subred
 
 Habilitamos la Traducción de Direcciones por Puerto.
 
-### Enrutamiento dinámico con OSPF[6]
+### Enrutamiento dinámico con OSPF[6]:
 
 > router ospf 1
 
