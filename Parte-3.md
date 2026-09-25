@@ -103,10 +103,19 @@ Ahora desde el switch 3 entraremos al CLI para ver la sesión activa:
 Con esto confirmamos que las interfaces virtuales terminales ya están configuradas y aceptan unas conexiones remotas, controlando las sesiones desde una red interna (En la imagen se ve el historial de sesiones de Telnet)
 
 
+***
+
+### **7. Verificación de enrutamiento dinámico WAN:**
+
+Validaremos que los routers de la nube WAN (los routers de la topología) conozcan las rutas públicas de la topología. Como ejemplo tomaremos el router ISP_BOG y utilizaremos `show ip route` para verificar la tabla de enrutamiento, y para ver los vecinos y los estados usaremos show `ip ospf neighbor`.
+
+<img width="786" height="462" alt="image" src="https://github.com/user-attachments/assets/2d481293-6b2e-452f-a3b4-7c6b518c30cb" />
+
+Confirmamos que hay relaciones directas en estado FULL con los routers vecinos con las interfaces serial0/0/0 y serial0/2/1, lo cual permite que al hacer `show ip route` genere rutas hechas dinámicamente usando OSPF (la letra O nos lo indica).
 
 
+***
 
-
-
+**### 8. Verificación de la traducción de direccions (NAT/PAT):**
 
 
