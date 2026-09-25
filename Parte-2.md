@@ -262,6 +262,10 @@ El servidor recibe la aceptación y registra en su tabla para que el nuevo dispo
 Este es un protocolo de la capa de aplicación encargado de mapear o traducir el nombre de dominio que utilizamos en nuestra aplicación [9]. Este lo configuramos en la parte de servicios del servidor DNS, aclarando la dirección y el nombre que utilizamos.
 
 <img width="1386" height="800" alt="image" src="https://github.com/user-attachments/assets/ce147ac2-6859-4331-b172-f79b1dafe654" />
+
+Para la configuración del DNS seguimos las instrucciones dadas por el profesor, poniendo primero nuesrtas inciales y el dominio .net
+
+Bajo esta configuración cualquier dispositivo puede ingresar por medio de la web todos los dispositivos que estén en la topología desde que haya sido configurados correctamente. 
  
 
 
@@ -371,6 +375,46 @@ Realizar la confirguración de los routers y hacer la respectiva validación
 
 Luis Felipe Bonilla Patino
 
+### Acta 2.3
+
+**Fecha:**
+
+22 de Septiembre de 2026
+
+**Lugar:**
+
+Campus Universidad de la Sabana
+
+**Personas implicadas:**
+
+1. Luis Felipe Bonilla Patino 
+2. Juan Esteban Bustos Marin 
+3. Juan David Ortiz Rendon
+
+**Objetivo de la sesión:**
+
+Analizar, comprender y realizar los procesos de configuración DNS y las respectivas pruebas necesarias.
+
+**Actividades realizadas:**
+
+Configuración del DNS y validación de funcionamiento
+
+**Hora:** 
+
+9:20 AM - 11:50 AM 
+
+1:30 PM - 3:00 PM
+
+**Estado:**
+
+Finalizado
+
+**Revisado por:**
+
+Juan Esteban Bustos Marin
+
+
+***
 
 # Uso de IA:
 
