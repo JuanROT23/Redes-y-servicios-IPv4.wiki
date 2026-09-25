@@ -73,7 +73,7 @@ Haremos ping con la IP de un host de otra VLAN. Para ello tomaremos la PC1 y hac
 
 ***
 
-**## 5. Verificación protocolo STP:**
+**### 5. Verificación protocolo STP:**
 
 Acá hay que validar que el STP esté activo para poder prevenir bucles de capa 2, es decir, en la conexión entre los switches. Además, queremos verificar cual fue el switch elegido para ser el "Puente Raíz". Usaremos el comando `show spanning-tree` sobre el switch 3.
 
@@ -86,7 +86,10 @@ Además, identificamos el dispositivo puente raíz asignando Fa0/1 con ese rol y
 
 ***
 
-6. Verificación de acceso remoto VTY:
+### **6. Verificación de acceso remoto VTY:**
+
+Validaremos que debe ser posible iniciar sesión remota desde un PC a las direcciones IP de administración de los switches y el router R_SOHO. Usaremos el comando `telnet` desde el PC y `show users` en los swtiches y routers
+
 
 
 
