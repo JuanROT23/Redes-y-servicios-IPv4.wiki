@@ -88,9 +88,19 @@ Además, identificamos el dispositivo puente raíz asignando Fa0/1 con ese rol y
 
 ### **6. Verificación de acceso remoto VTY:**
 
-Validaremos que debe ser posible iniciar sesión remota desde un PC a las direcciones IP de administración de los switches y el router R_SOHO. Usaremos el comando `telnet` desde el PC y `show users` en los swtiches y routers
+Validaremos que debe ser posible iniciar sesión remota desde un PC a las direcciones IP de administración de los switches y el router R_SOHO. Usaremos el comando `telnet` desde el PC y `show users` en los swtiches y routers.
 
+Como ejemplo, haremos telnet desde la PC2 con la IP de administración del switch 3 (172.21.9.4)
 
+<img width="568" height="137" alt="image" src="https://github.com/user-attachments/assets/d4a35e90-2230-493d-a0f7-38c81cba2d11" />
+
+La linea con el asterisco indica la sesion que abrimos remotamente con la IP 172.21.9.4, confirmando que las lineas virtuales terminales responden como debe ser y que hay conectividad entre el equipo de gestion y el switch usando enrutamiento inter-VLAN.
+
+Ahora desde el switch 3 entraremos al CLI para ver la sesión activa:
+
+<img width="562" height="213" alt="image" src="https://github.com/user-attachments/assets/ba842552-0387-45ba-a726-c99d20b3a86a" />
+
+Con esto confirmamos que las interfaces virtuales terminales ya están configuradas y aceptan unas conexiones remotas, controlando las sesiones desde una red interna (En la imagen se ve el historial de sesiones de Telnet)
 
 
 
