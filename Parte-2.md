@@ -233,9 +233,11 @@ En este caso la razón directa por la cual encontramos OSPF la mejor opción es 
 
 ###Configuración DNS Server y DHCP 
 
+**DHCP**
+
 <img width="697" height="738" alt="image" src="https://github.com/user-attachments/assets/9386213b-a230-49f4-a256-6ada052b2ac6" />
 
-En esta imagen podemos observar como se activa el proceso de DHCP que se basa en el proceso DORA[8]. En este caso nosotros solo tuvimos que asignarle una dirección IP y activar los servicios, definiendo cada VLAN con su mascara según el subneteo previamente realizado y el inicio de la dirección IP.
+En esta imagen podemos observar como se activa el proceso de DHCP que se basa en el proceso DORA[8]. En este caso nosotros solo tuvimos que asignarle una dirección IP y activar los servicios, definiendo cada VLAN con su mascara (si es necesario también el del WLC y DNS) según el subneteo previamente realizado y el inicio de la dirección IP.
 
 Cómo funciona?  
 
@@ -255,7 +257,12 @@ El dispositivo nuevo acepta la oferta dada por el servidor DHCP
 
 El servidor recibe la aceptación y registra en su tabla para que el nuevo dispositivo tenga acceso a la dirección IP
 
+**DNS**
 
+Este es un protocolo de la capa de aplicación encargado de mapear o traducir el nombre de dominio que utilizamos en nuestra aplicación [9]. Este lo configuramos en la parte de servicios del servidor DNS, aclarando la dirección y el nombre que utilizamos.
+
+<img width="1386" height="1482" alt="image" src="https://github.com/user-attachments/assets/ce147ac2-6859-4331-b172-f79b1dafe654" />
+ 
 
 
 ***
