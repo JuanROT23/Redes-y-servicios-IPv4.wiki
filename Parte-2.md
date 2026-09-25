@@ -31,38 +31,29 @@ Finalmente nos quedaría interconectado todo el sistema de la siguiente manera:
 ***
 
 
-## Configuración de VLANs
+## Configuración de switches: 
 
-1. Configurar y crear las VLANs:
+En esta segunda parte vamos describir el proceso de configuración aplicado a los switches de nuestra red Soho (SW1_Intranet, SW2_Intranet y SW3_Intranet). Veresmos el proceso de configuración segmentado por 2 partes, switches (el checklist propuesto por el profesor) y las VLANs.
 
-En los 3 Switches se pone
+<img width="1381" height="898" alt="image" src="https://github.com/user-attachments/assets/3239254a-413a-4dcd-a77d-a466aedc833c" />
 
-<img width="692" height="592" alt="image" src="https://github.com/user-attachments/assets/cfe07daa-5f24-4876-bbec-e801207bebc8" />
+### Configuraciones base:
 
-Y con el comando "show vlan brief" se observa que se crean las Vlans
+Para este primer acercamiento de configuración simplificamos el proceso de explicación en los comandos que más utilizamos para no repetir imagenes siempre, por lo que a continuación les mostramos los comandos utilizados: 
 
-<img width="723" height="277" alt="image" src="https://github.com/user-attachments/assets/3d2d6858-172d-475a-a784-c96ae24a935c" />
+> enable
+configure terminal
+hostname SW1_Intranet
+enable secret class
+line console 0
+ password cisco
+ login
+line vty 0 15
+ password cisco
+ login
+exit
 
-
-2. Asignar Puertos de Acceso en:
-
-SW2_Intranet
-
-<img width="678" height="247" alt="image" src="https://github.com/user-attachments/assets/be21fb63-c17a-4ac5-b015-b957cbee5c7f" />
-
-SW3_Intranet
-
-<img width="677" height="262" alt="image" src="https://github.com/user-attachments/assets/fed25dd1-76da-41f9-9b4b-0a6f2c7025fc" />
-
-3. Configurar enlaces truncales:
-
-Se hace en todos los switches
-
-<img width="950" height="427" alt="image" src="https://github.com/user-attachments/assets/5a482491-8516-4603-a735-f5c7340f1ef5" />
-
-sale:
-<img width="605" height="248" alt="image" src="https://github.com/user-attachments/assets/6361fffc-9e87-4394-9836-f2b675ae7b5a" />
-
+> 
 
 
 ***
