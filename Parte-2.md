@@ -266,6 +266,17 @@ Este es un protocolo de la capa de aplicación encargado de mapear o traducir el
 Para la configuración del DNS seguimos las instrucciones dadas por el profesor, poniendo primero nuesrtas inciales y el dominio .net
 
 Bajo esta configuración cualquier dispositivo puede ingresar por medio de la web todos los dispositivos que estén en la topología desde que haya sido configurados correctamente. 
+
+Además configuramos el server HTTP, para activar este proceso y seguidamente modificamos el texto para que dijera un mensaje al ingresar a la página.
+
+<img width="1370" height="900" alt="image" src="https://github.com/user-attachments/assets/12fe1999-d73f-4785-bb55-651c24e53008" />
+
+Acá prendimos el servicio.
+
+<img width="1386" height="900" alt="image" src="https://github.com/user-attachments/assets/fc6dda31-0f69-4cd4-9f15-82004817175f" />
+
+Y acá modificamos la información en pantalla.
+
  
 
 
