@@ -53,7 +53,7 @@ Acá validamos que los equipos de la misma VLAN se comuniquen entre si, que lleg
 
 Utilizaremos el comando `Ping` según la prueba que se vaya a realizar
 
-### Para la Misma VLAN: 
+## Para la Misma VLAN: 
 Se hace ping con la IP de un Host de la misma VLAN
 
 
