@@ -286,11 +286,30 @@ Para este paso final vamos a configurar el controllador que nos va a ayudar a qu
 
 Aquí en esta primera imgane podemos identificar la configuración base de nuestro controlador, definimos los parametros básicos del sistema como por ejemplo el nombre del equipo. 
 
-<img width="2130" height="1154" alt="image" src="https://github.com/user-attachments/assets/8e8a6a8f-f93f-4b0e-8aa7-fc21954f0c70" />
+<img width="2128" height="756" alt="image" src="https://github.com/user-attachments/assets/54ad97e1-1e70-4d08-b1a4-57e3d53b4c80" />
 
 Aquí es donde configuramos las interfaces virtuales, donde podemos visualisar las redes lógicas mapeadas en el controlador, como la son la 99 (172.21.9.2), la 80(172.21.4.3)
 
-<img width="761" height="825" alt="image" src="https://github.com/user-attachments/assets/167c822d-1268-435a-b99a-1c6aefb94fde" />
+<img width="2133" height="1154" alt="image" src="https://github.com/user-attachments/assets/59dd623a-dbd3-4fd0-bd06-735be4e0f124" />
+
+En la sección WLANs, el controlador gestiona los identificadores de servicio inalámbrico broadcasted por el Access Point (LAP1):
+
+* Guest: Configurada en la VLAN 35 con políticas de seguridad adaptadas (como WPA2-PSK).
+
+* Internal: Configurada en la VLAN 80 para el acceso del personal o usuarios internos de la red SOHO.
+
+<img width="2131" height="751" alt="image" src="https://github.com/user-attachments/assets/de949953-a5b5-4c90-a129-aeda03c3ae49" />
+
+En la pestaña WIRELESS -> Access Points -> All APs, se confirma que el LAP1 (modelo AIR-CAP3702I-A-K9) se ha comunicado exitosamente con el controlador mediante el túnel CAPWAP.
+
+Aquí podemos observar su dirección IP asignada (172.21.9.10), su dirección MAC, el estado administrativo en Enabled y el estado operacional en REG (Registrado), lo que valida que el Access Point ya está recibiendo la configuración de las redes Wi-Fi creadas en el WLC.
+
+<img width="682" height="733" alt="image" src="https://github.com/user-attachments/assets/12fb4dbb-c0b8-4f04-acfc-cdf0a0a23755" />
+
+Finalmente digitamos los datos que habíamos puesto previamente en la configuración desde el dispositivo celular y validamos que este funcionando correctamente. 
+
+Para este caso final 
+
 
 
 
@@ -441,7 +460,37 @@ Juan Esteban Bustos Marin
 
 ***
 
-# Uso de IA:
+# Uso de IA: Gemini 3.6 flash
+
+Mensaje: 
+
+> ¿Por qué pudo haber fallado la configuración de nuestro WLC? 
+
+Respuesta: 
+
+> 
+
+
+***
+
+Mensaje: 
+
+> Puedes ayudarme listando los comandos de configuraciones para familiarizarme más y entender más a fondo sobre temas de configuración por comandos en Cisco? 
+
+Respuesta: 
+
+> Basándome en los documentos y fuentes proporcionadas sobre la configuración de equipos de red Cisco, aquí tienes el listado de los comandos básicos de configuración para switches y routers:Nombrar el switch / router: Switch(config)# hostname name   Establecer la contraseña del modo privilegiado: Switch(config)# enable secret password   Entrar a la configuración de la línea de consola: Switch(config)# line console 0   Establecer la contraseña de consola: Switch(config-line)# password password   Requerir inicio de sesión en consola/VTY: Switch(config-line)# login   Entrar al modo de configuración de líneas virtuales (VTY): Switch(config)# line vty 0 15   Establecer la contraseña de VTY (Telnet): Switch(config-line)# password password   Configurar un mensaje de bienvenida (Banner MOTD): Switch(config)# banner motd # message #   Configurar la interfaz de VLAN: Switch(config)# interface vlan number   Asignar dirección IP a una interfaz: Switch(config-if)# ip address address mask   Configurar un puerto para modo de acceso: Switch(config-if)# switchport mode access   Asignar una VLAN de acceso a un puerto: Switch(config-if)# switchport access vlan number   Configurar la velocidad del puerto a 100 Mbps: Switch(config-if)# speed 100   Configurar el modo dúplex a full: Switch(config-if)# duplex full   Configurar la velocidad en autoconfiguración: Switch(config-if)# speed auto   Configurar el dúplex en autoconfiguración: Switch(config-if)# duplex auto   Activar una interfaz (No apagar): Switch(config-if)# no shutdown   Configurar la puerta de enlace predeterminada (Default Gateway): Switch(config)# ip default-gateway address   Habilitar la autenticación HTTP usando una base de datos local: Switch(config)# ip http authentication enable   Configurar el servicio HTTP en el switch: Switch(config)# ip http server   Crear un mapeo estático en la tabla de direcciones MAC: Switch(config)# mac-address-table static mac-address vlan { 1-4096, ALL } interface interface-id   Guardar los cambios de configuración: Switch# copy running-config startup-config   Desactivar la búsqueda de DNS no deseada: R1(config)# no ip domain-lookup   Eliminar la base de datos de VLAN: Switch# delete flash:vlan.dat   Eliminar la configuración de inicio (Startup-config): Switch# erase startup-config   
+
+
+***
+
+### Qué análisis tuvimos al respecto frente a la ayuda de la IA?
+
+Nosotros ya teníamos conocimientos previos vistos en clase sobre algunos temas de configuración por comandos, sin embargo no lo teniamos muy familiarizado a la hora de la practica, por lo que la IA nos ayudo mucho a terminar de sentar esas bases de configuración para este laboratior. Adicionalmente con el problema que tuvimos con el WLC intentamos muchas de las cosas que nos llego a recomendar sin embargo no dimos con el chiste y no pudimos realizar el proceso de forma correcta, por lo que el diagnostico que nos dió nos ayudo para las futuras configuraciones estar más pendiente al respecto y buscar soluciones a la hora de este tipo de problemas.
+
+
+
+
 
 
 
