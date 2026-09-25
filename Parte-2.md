@@ -39,7 +39,7 @@ En esta segunda parte vamos describir el proceso de configuración aplicado a lo
 
 ### Configuraciones base:
 
-Para este primer acercamiento de configuración simplificamos el proceso de explicación en los comandos que más utilizamos para no repetir imagenes siempre, por lo que a continuación les mostramos los comandos utilizados: 
+Para este primer acercamiento de configuración simplificamos el proceso de explicación en los comandos que más utilizamos para no repetir imagenes siempre, por lo que a continuación les mostramos los comandos utilizados (estos comandos fueron tomados de [4] y de los materiales propuestos por el profesor Juan Manuel Aranda King con ayuda de la IA): 
 
 > enable
 
@@ -156,9 +156,80 @@ Bajamos un nivel jerarquico
 En este paso final lo que hacemos es asegurarnos que a la hora de apagar o reiniciar los cambios no se pierdan, pasando la información de la memoria volátil a la memoria no volátil
 
 
+### Configuración de routers: 
 
+Para este acercamiento se identificó el router borde (R_soho) para cumplir 3 acciones importantes en nuestro sistema:
 
+1. Enrutamiento entre dominios broadcast.
 
+2. Traducciones de direcciones IP privadas a públicas para que nuestros dispositivos puedan comunicarse con internet.
+
+3. Enrutamiento dinámico (OSPRF).
+
+> interface FastEthernet 0/0
+> no shutdown
+
+La combinación de estas dos lineas de comandos encienden la interfaz física principal. En Router-on-a-Stick, la interfaz física se mantiene encendida sin una IP asignada de manera directa.
+
+> interface FastEthernet 0/0.40
+
+Creamos una dubinterfaz lógica asociada al puerto físico.
+
+> encapsulation dot1Q 40
+
+Aqui definimos el protocolo de encapsulado.
+
+> ip address 172.21.8.1 255.255.255.0
+
+Asignamos la dirección IP que va a servir como la puerta por defecto 
+
+> ip helper-address 172.21.8.2
+
+Convertimos el router en un agente de retransmisión DHCP. Transformando las solicitudes DHCP de difusión local en mensajes de unidifución dirigidos hacia la IP central del servidor DHCP
+
+### Traducción de direcciones: NAT
+
+> ip nat inside
+
+Designamos la la interfaz como la zona interna/privada del proceso NAT.
+
+> ip nat outside
+
+Aqui designamos la interfaz hacia el proveedor de servicios (ISP) como la zona externa / pública del proceso NAT.
+
+> access-list 1 permit 172.21.0.0 0.0.255.255
+
+Definimos una Lista de Control de Acceso que identifica todo el bloque de subredes privadas internas elegibles para la traducción IP. El parámetro 0.0.255.255 corresponde a la máscara wildcard.
+
+> ip nat inside source list 1 interface FastEthernet 0/1 overload
+
+Habilitamos la Traducción de Direcciones por Puerto.
+
+### Enrutamiento dinámico con OSPF[6]
+
+> router ospf 1
+
+Activamos el proceso del protocolo de enrutamiento dinámico OSPF con el Identificador de Proceso local 1.
+
+> network 172.21.0.0 0.0.255.255 area 0
+
+Publicamos las subredes de la LAN SOHO e ingresa sus interfaces al Área.
+
+> network 201.250.5.0 0.0.0.255 area 0
+
+Publicamos el enlace WAN hacia el ISP en el Área 0.
+
+> exit
+
+Bajamos un nivel jerárquico en la configuración 
+
+> copy running-config startup-config
+
+Guardamos la información de manera permanente
+
+Ahora es importante aclarar, por qué utilizamos OSPF? 
+
+En este caso la razón directa por la cual encontramos OSPF la mejor opción es porque es un estándar abierto multiproveedor que utiliza un algoritmo de estado de enlace (Dijkstra) para calcular la ruta de menor costo basándose en el ancho de banda, lo que garantiza una rápida convergencia sin bucles de enrutamiento y una excelente escalabilidad jerárquica por áreas que optimiza el consumo de CPU y memoria en los routers al propagar cambios en la red[7].
 
 ***
 
@@ -193,6 +264,83 @@ Comprender y aplicar conocimientos de cableado estructural, generando la prácti
 Luis Felipe Bonilla Patino
 
 ### Acta 2.1
+
+**Fecha:** 16 de septiembre de 2026
+
+**Lugar:** Campus Universidad de la Sabana
+
+** Personas implicadas **
+
+1. Luis Felipe Bonilla 
+
+2. Juan Esteban Bustos
+
+**Objetivo del día:** Empezar con la configuración básica de switches y VLANs basandonos en los requerimientos del problema, siguiendo el paso a paso propuesto por el profesor e identificar esos procesos claves del proceso de configuración.
+
+**Actividades realizadas:** 
+
+1. Generar los comandos y aplicarlos dentro del apartado de configuraciones. 
+
+2. Validar los procesos que acabos de realizar.
+
+**Hora:**
+
+11:10 PM - 1:00 PM 
+
+5:00 PM - 8:00 PM 
+
+**Estado:** 
+
+Finalizado
+
+**Validación revisión**
+
+Juan David Ortiz Rendon
+
+### Acta 2.2
+
+**Fecha:** 
+
+21 de septiembre de 2026
+
+**Lugar:**
+
+Campus Universidad de la Sabana y virtualidad
+
+**Personas Implicadas:**
+
+1. Juan Esteban Bustos Marín
+
+2. Juan David Ortiz Rendon 
+
+3. Luis Felipe Bonilla Patino
+
+**Objetivo del día:**
+
+Realizar la confirguración de los routers y hacer la respectiva validación
+
+**Actividades realizadas:**
+
+* Implementar los comandos para la configuración de routers 
+
+* Validación posterior de los procesos de configuración 
+
+**Hora:**
+
+11:20 AM - 1:00PM 
+
+6:00 PM - 8:00PM
+
+**Estado:** Finalizado
+
+** Validado por:**
+
+Luis Felipe Bonilla Patino
+
+
+
+
+
 
 
 
