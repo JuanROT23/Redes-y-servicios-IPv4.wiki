@@ -12,11 +12,15 @@ Para ello, en los PCs, laptop y servidores se usará el comando `ipconfig /all`,
 
 <img width="635" height="417" alt="image" src="https://github.com/user-attachments/assets/cadf58ef-6f86-4d6b-960f-aa17c3a8fcb6" />
 
-Se puede observar que las asignaciones en los nodos terminales se realizaron con éxito.
+Se tomó como ejemplo el PC2: Pudimos observar que las asignaciones en los nodos terminales se realizaron con éxito.
 
 <img width="686" height="505" alt="image" src="https://github.com/user-attachments/assets/e3c1c858-d480-4c67-b93d-7e5edb6b92cc" />
 
 En los Switches las direcciones IP aparecen como "unassigned" ya que son puertos de capa 2, simplemente estos transportan las tramas dentro de sus VLANs. Además, se muestra que los primeros puertos (6 puertos) tienen cables conectados por lo que físicamente esto esta bien. Por último cuando se muestra el estado "up/up" con la dirección IP `172.21.9.4` nos dice que la VLAN 99 esta activa por medio de los enlaces troncales y que el Switch ya es accesible dentro de la red local.
+
+
+
+
 
 
 
