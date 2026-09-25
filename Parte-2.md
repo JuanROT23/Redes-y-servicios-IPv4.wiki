@@ -235,6 +235,23 @@ En este caso la razón directa por la cual encontramos OSPF la mejor opción es 
 
 <img width="697" height="738" alt="image" src="https://github.com/user-attachments/assets/9386213b-a230-49f4-a256-6ada052b2ac6" />
 
+En esta imagen podemos observar como se activa el proceso de DHCP que se basa en el proceso DORA[8]
+
+**D:** Discover 
+
+Acá es cuando un dispositivo nuevo sin una dirección IP pregunta si hay un servidor DHCP activo para poder pasar a los diferentes procesos.
+
+**O:** Offer
+
+Acá es donde nuestro DHCP server dice: "Si estoy yo, tengo estas direcciones con sus parámetros", es decir, le ofrece al nuevo disposito una dirección Ip.
+
+**R** Request
+
+El dispositivo nuevo acepta la oferta dada por el servidor DHCP
+
+**A:** Acknowledgment
+
+El servidor recibe la aceptación y registra en su tabla para que el nuevo dispositivo tenga acceso a la dirección IP
 
 
 ***
