@@ -25,7 +25,7 @@ De aquí para adelante nos dedicamos a interconectar cada dispositivo mediante e
 
 Finalmente nos quedaría interconectado todo el sistema de la siguiente manera: 
 
-<img width="1800" height="800" alt="Screenshot 2026-09-16 at 7 36 46 PM" src="https://github.com/user-attachments/assets/af2879e5-761d-4b4f-9bc1-bca109e8f256" />
+<img width="1800" height="600" alt="Screenshot 2026-09-16 at 7 36 46 PM" src="https://github.com/user-attachments/assets/af2879e5-761d-4b4f-9bc1-bca109e8f256" />
 
 
 ***
