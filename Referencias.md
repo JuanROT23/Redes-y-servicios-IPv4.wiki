@@ -9,3 +9,7 @@
 [4] Catalyst 2960 Switch Command Reference. (2007). https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst2960/software/release/12-2_37_se/command/reference/cr.pdf
 
 [5] Molenaar, R. (2025, October 9). VLAN configuration on Cisco IOS Switch. NetworkLessons.com. https://networklessons.com/switching/how-to-configure-vlans-on-cisco-catalyst-switch
+
+[6] Upravnik. (2023, February 26). OSPF configuration. Study CCNA. https://study-ccna.com/ospf-configuration/
+
+[7] OSPF Link State or Vector Distance Routing Protocol? (2022, June 18). Cisco Community. https://community.cisco.com/t5/networking-blogs/ospf-link-state-or-vector-distance-routing-protocol/ba-p/4634278
