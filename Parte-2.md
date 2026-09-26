@@ -278,7 +278,7 @@ Acá prendimos el servicio.
 Y acá modificamos la información en pantalla.
 
 
-### Configuración WLC
+### Configuración WLC[10]
 
 Para este paso final vamos a configurar el controllador que nos va a ayudar a que nuestros dispositivos de red inalambricos tengan acceso a internet y puedan navegor como cualquier otro dispositivo. 
 
