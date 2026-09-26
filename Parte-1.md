@@ -108,10 +108,14 @@ Para este primer acercamiento de nuestro laboratorio no tuvimos que hacer uso de
 
 **Mensaje:**
 
->
+> Podrías validar con la información que te mande de las IP el subneteo que realicé?
 
 **Respuesta:**
 
->  
+> Tras revisar el subneteo para el Grupo 5, se confirma que el cálculo binario y las máscaras resultantes son totalmente correctos: para el Escenario 1 de la red SOHO (172.21.0.0/16), el primer grupo de VLANs (35 y 80) requiere 10 bits de host ($2^{10}-2 = 1022$ IPs útiles), generando una máscara 255.255.252.0 (/22) con 64 subredes de 1022 IPs cada una, mientras que el segundo grupo (VLANs 40 y 99) necesita 8 bits de host ($2^8-2 = 254$ IPs útiles), resultando en una máscara 255.255.255.0 (/24) con 256 subredes de 254 IPs disponibles; para el Escenario 2 de Servidores (203.0.118.0/23), alojar 10 hosts exige 4 bits de host ($2^4-2 = 14$ IPs útiles), lo que ajusta la máscara a 255.255.255.240 (/28) ofreciendo 32 subredes con saltos de 16 y 14 IPs útiles por subred; finalmente, el Escenario 3 para la red WAN se calcula correctamente como 97.110.85.0/24 ($80 + 5 = 85$).
+
+**Validación:** 
+
+Acá realmente lo que hicimos fue retroceder pasos en la lecturar propuestas para las clases hasta llegar a la clase de subneteo y revisar nuevamente si los resultados que nos habían dado hacen sentido y si fue así.
 
 
