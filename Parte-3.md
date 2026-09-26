@@ -119,7 +119,7 @@ Confirmamos que hay relaciones directas en estado FULL con los routers vecinos c
 
 Comprobar que el router R_SOHO traduzca las IPs privadas a la IP pública asignada en su interfaz WAN cuando sale hacia Internet. Utilizaremos `show ip nat translations` para ver la tabla de traducciones activas.
 
-Primer generamos trafico hacia internet, por lo que entramos desde un pc en el web browser y colocamos http://lfbpjebmjdor.net (http://Iniciales_nombres_estudiantes.net).
+Primero generamos trafico hacia internet, por lo que entramos desde un pc en el web browser y colocamos http://lfbpjebmjdor.net (http://Iniciales_nombres_estudiantes.net).
 
 <img width="1653" height="372" alt="image" src="https://github.com/user-attachments/assets/bb18f3ca-9f66-4a64-b6b7-43eb8741661a" />
 
@@ -127,7 +127,15 @@ Luego ejecutamos `show ip nat translations` y obtenemos:
 
 <img width="626" height="127" alt="image" src="https://github.com/user-attachments/assets/1eb47cdb-4bd6-4d5b-af48-91deeb8013fb" />
 
+Con esto validamos el funcionamiento del NAT con PAT en R_SOHO. Observamos que la IP privada 172.21.4.11 se traduce correctamente a la IP publica 201.250.5.1 asignada a la interfaz externa del router.
 
 
+***
 
+## **9. Verificación de resolución de nombres (DNS) y Servicio Web (HTTP):**
 
+Confirmaremos que los usuarios dentro de la red SOHO puedan traducir el nombre del dominio personalizado (que en nuestro caso será `http://lfbpjebmjdor.net`) a la IP publica del servidor web y poder cargar la página por el puerto 80, tal y como se solicita en el laboratorio. Utilizaremos el comando `nslookup` y Accederemos desde el Web Browser de un PC al dominio ya mencionado.
+
+<img width="286" height="142" alt="image" src="https://github.com/user-attachments/assets/394b8988-b0e8-4587-af66-05c72ea31416" />
+
+<img width="1648" height="391" alt="image" src="https://github.com/user-attachments/assets/cc2e617c-44c5-4bdf-b729-2f3a7f5ecc44" />
