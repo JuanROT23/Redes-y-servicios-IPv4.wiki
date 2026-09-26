@@ -142,3 +142,31 @@ Confirmaremos que los usuarios dentro de la red SOHO puedan traducir el nombre d
 <img width="286" height="142" alt="image" src="https://github.com/user-attachments/assets/394b8988-b0e8-4587-af66-05c72ea31416" />
 
 <img width="1648" height="391" alt="image" src="https://github.com/user-attachments/assets/cc2e617c-44c5-4bdf-b729-2f3a7f5ecc44" />
+
+
+***
+
+# Acta 3: Finalización
+
+**Fecha**: 
+
+**Lugar**: Campus universidad de la Sabana 
+
+** Personas Implicadas **
+
+1. Juan David Ortiz Rendon
+2. Luis Felipe Bonilla Patino
+3. Juan Esteban Bustos Marin
+
+**Objetivo del día**
+
+
+
+**Registro de actividades**
+
+
+
+**Hora:** 
+
+**Estado:** Finalizado
+
