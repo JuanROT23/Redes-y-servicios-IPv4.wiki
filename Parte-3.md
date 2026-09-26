@@ -55,7 +55,7 @@ Acá validamos que los equipos de la misma VLAN se comuniquen entre si, que lleg
 
 Utilizaremos el comando `Ping` según la prueba que se vaya a realizar
 
-### Para la Misma VLAN: 
+# Para la Misma VLAN: 
 Se hace ping con la IP de un Host de la misma VLAN. Para ello entramos al command Prompt de la PC1 y hacemos ping con la PC3 (172.21.0.11) ya que se encuentran en la misma VLAN
 
 <img width="460" height="207" alt="image" src="https://github.com/user-attachments/assets/c49b5343-259b-4c28-93d1-eeaac4dac14a" />
