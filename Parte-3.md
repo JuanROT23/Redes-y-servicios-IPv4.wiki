@@ -76,7 +76,7 @@ Haremos ping con la IP de un host de otra VLAN. Para ello tomaremos la PC1 y hac
 
 ***
 
-## **5. Verificación protocolo STP:**
+### **5. Verificación protocolo STP:**
 
 Acá hay que validar que el STP esté activo para poder prevenir bucles de capa 2, es decir, en la conexión entre los switches. Además, queremos verificar cual fue el switch elegido para ser el "Puente Raíz". Usaremos el comando `show spanning-tree` sobre el switch 3.
 
