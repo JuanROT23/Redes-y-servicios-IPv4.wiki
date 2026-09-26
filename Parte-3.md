@@ -135,7 +135,7 @@ Con esto validamos el funcionamiento del NAT con PAT en R_SOHO. Observamos que l
 
 ***
 
-## **9. Verificación de resolución de nombres (DNS) y Servicio Web (HTTP):**
+### **9. Verificación de resolución de nombres (DNS) y Servicio Web (HTTP):**
 
 Confirmaremos que los usuarios dentro de la red SOHO puedan traducir el nombre del dominio personalizado (que en nuestro caso será `http://lfbpjebmjdor.net`) a la IP publica del servidor web y poder cargar la página por el puerto 80, tal y como se solicita en el laboratorio. Utilizaremos el comando `nslookup` y Accederemos desde el Web Browser de un PC al dominio ya mencionado.
 
