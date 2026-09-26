@@ -115,8 +115,19 @@ Confirmamos que hay relaciones directas en estado FULL con los routers vecinos c
 
 
 ***
-
-**### 8. Verificación de la traducción de direccions (NAT/PAT):**
+### **8. Verificación de la traducción de direccions (NAT/PAT):**
 
 Comprobar que el router R_SOHO traduzca las IPs privadas a la IP pública asignada en su interfaz WAN cuando sale hacia Internet. Utilizaremos `show ip nat translations` para ver la tabla de traducciones activas.
+
+Primer generamos trafico hacia internet, por lo que entramos desde un pc en el web browser y colocamos http://lfbpjebmjdor.net (http://Iniciales_nombres_estudiantes.net).
+
+<img width="1653" height="372" alt="image" src="https://github.com/user-attachments/assets/bb18f3ca-9f66-4a64-b6b7-43eb8741661a" />
+
+Luego ejecutamos `show ip nat translations` y obtenemos:
+
+<img width="626" height="127" alt="image" src="https://github.com/user-attachments/assets/1eb47cdb-4bd6-4d5b-af48-91deeb8013fb" />
+
+
+
+
 
