@@ -118,4 +118,5 @@ Confirmamos que hay relaciones directas en estado FULL con los routers vecinos c
 
 **### 8. Verificación de la traducción de direccions (NAT/PAT):**
 
+Comprobar que el router R_SOHO traduzca las IPs privadas a la IP pública asignada en su interfaz WAN cuando sale hacia Internet. Utilizaremos `show ip nat translations` para ver la tabla de traducciones activas.
 
