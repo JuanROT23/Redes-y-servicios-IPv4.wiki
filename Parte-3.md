@@ -148,6 +148,8 @@ Confirmaremos que los usuarios dentro de la red SOHO puedan traducir el nombre d
 
 # Acta 3: Finalización
 
+## Acta 3.1:
+
 **Fecha**: 
 
 **Lugar**: Campus universidad de la Sabana 
