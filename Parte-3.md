@@ -158,18 +158,18 @@ Confirmaremos que los usuarios dentro de la red SOHO puedan traducir el nombre d
 2. Luis Felipe Bonilla Patino
 3. Juan Esteban Bustos Marin
 
-**Objetivo del día**
-
-Reunirse en una hora establecida para realizar el video de 5 minutos donde se explique claramente el desarrollo y los resultados obtenidos tras terminar los requerimientos del laboratorio.
+**Objetivo del día** Reunirse en una hora establecida para realizar el video de 5 minutos donde se explique claramente el desarrollo y los resultados obtenidos tras terminar los requerimientos del laboratorio.
 
 
 **Registro de actividades**
 
--Organizar las ideas
+* Establecer un horario donde todos los integrantes tengan disponibilidad
 
+* Organizar las ideas y lo que cada uno de los integrantes explicará en el video
 
+* Grabar cada parte y luego juntar las partes del video
 
-**Hora:** 
+**Hora:** 2:30 pm
 
 **Estado:** Finalizado
 
