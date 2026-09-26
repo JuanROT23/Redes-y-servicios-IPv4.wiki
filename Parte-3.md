@@ -148,6 +148,33 @@ Confirmaremos que los usuarios dentro de la red SOHO puedan traducir el nombre d
 
 # Acta 3: Finalización
 
+## Acta 3.1
+
+**Fecha**: 25-09-2026
+
+**Lugar**: Campus universidad de la Sabana 
+
+** Personas Implicadas **
+
+1. Juan David Ortiz Rendon
+2. Luis Felipe Bonilla Patino
+3. Juan Esteban Bustos Marin
+
+**Objetivo del día** Revisar cada uno de los requerimientos del laboratorio para validar que se cumplan completamente y garantizar que se puedan realizar todas las pruebas de validación necesarias.
+
+
+**Registro de actividades**
+
+* Revisar, releer y analizar el pdf proporcionado por el profesor para verificar que se cumpla todo.
+
+
+**Hora:** 12:00 pm
+
+**Estado:** Finalizado
+
+
+## Acta 3.2
+
 **Fecha**: 25-09-2026
 
 **Lugar**: Campus universidad de la Sabana 
@@ -173,3 +200,27 @@ Confirmaremos que los usuarios dentro de la red SOHO puedan traducir el nombre d
 
 **Estado:** Finalizado
 
+## Acta 3.3
+
+**Fecha**: 25-09-2026
+
+**Lugar**: Campus universidad de la Sabana 
+
+** Personas Implicadas **
+
+1. Juan Esteban Bustos Marin
+
+**Objetivo del día** Documentar todas las pruebas realizadas usando comandos para cada una de ellas y adjuntando imágenes para demostrar su funcionamiento
+
+
+**Registro de actividades**
+
+* Establecer cuantas pruebas se deben realizar
+
+* Documentar cada prueba una por una con imágenes y su explicación
+
+**Hora:** 5:00 pm
+
+**Estado:** Finalizado
+
+**Revisado por:** Juan David Ortiz y Luis Felipe Bonilla
