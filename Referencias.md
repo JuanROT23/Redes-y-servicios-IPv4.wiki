@@ -17,3 +17,5 @@
 [8] ManageEngine, communications@manageengine.com. (n.d.). DHCP DORA: qué es y cómo funciona | ManageEngine OpUtils. ManageEngine. https://www.manageengine.com/latam/oputils/tech-topics/proceso-dhcp-dora.html
 
 [9] ¿Qué es DNS? (n.d.). CloudFlare. https://www.cloudflare.com/es-es/learning/dns/what-is-dns/
+
+[10] Configuración de la autorización del punto de acceso en una red inalámbrica unificada. (2021, June 23). Cisco. https://www.cisco.com/c/es_mx/support/docs/wireless/4400-series-wireless-lan-controllers/98848-lap-auth-uwn-config.html
