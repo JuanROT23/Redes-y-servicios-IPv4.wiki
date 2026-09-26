@@ -310,6 +310,11 @@ Finalmente digitamos los datos que habíamos puesto previamente en la configurac
 
 A pesar de comprobar que toda la estructura lógica (interfaces dinámicas, SSIDs, la IP del WLC en el servidor DHCP y el etiquetado de los enlaces troncales y de acceso) estaba configurado correctamente, la asociación automática no terminó de funcionar. Concluimos que este comportamiento responde a una limitación técnica del simulador Cisco Packet Tracer respecto a la negociación del protocolo CAPWAP, un problema de sincronización y emulación que suele presentarse en entornos virtuales similares.
 
+### Tabla de direccionamiento
+
+<img width="640" height="1223" alt="image" src="https://github.com/user-attachments/assets/5a73fd0c-3693-41cb-a3ea-6b177c945882" />
+
+
 ***
 
 # Acta 2: Realización
