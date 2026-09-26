@@ -148,9 +148,7 @@ Confirmaremos que los usuarios dentro de la red SOHO puedan traducir el nombre d
 
 # Acta 3: Finalización
 
-## Acta 3.1:
-
-**Fecha**: 
+**Fecha**: 25-09-2026
 
 **Lugar**: Campus universidad de la Sabana 
 
@@ -162,9 +160,12 @@ Confirmaremos que los usuarios dentro de la red SOHO puedan traducir el nombre d
 
 **Objetivo del día**
 
+Reunirse en una hora establecida para realizar el video de 5 minutos donde se explique claramente el desarrollo y los resultados obtenidos tras terminar los requerimientos del laboratorio.
 
 
 **Registro de actividades**
+
+-Organizar las ideas
 
 
 
