@@ -219,7 +219,7 @@ Confirmaremos que los usuarios dentro de la red SOHO puedan traducir el nombre d
 
 * Documentar cada prueba una por una con imágenes y su explicación
 
-**Hora:** 5:00 pm
+**Hora:** 4:00 pm
 
 **Estado:** Finalizado
 
