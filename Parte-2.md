@@ -308,10 +308,7 @@ Aquí podemos observar su dirección IP asignada (172.21.9.10), su dirección MA
 
 Finalmente digitamos los datos que habíamos puesto previamente en la configuración desde el dispositivo celular y validamos que este funcionando correctamente. 
 
-Para este caso final 
-
-
-
+A pesar de comprobar que toda la estructura lógica (interfaces dinámicas, SSIDs, la IP del WLC en el servidor DHCP y el etiquetado de los enlaces troncales y de acceso) estaba configurado correctamente, la asociación automática no terminó de funcionar. Concluimos que este comportamiento responde a una limitación técnica del simulador Cisco Packet Tracer respecto a la negociación del protocolo CAPWAP, un problema de sincronización y emulación que suele presentarse en entornos virtuales similares.
 
 ***
 
@@ -468,7 +465,7 @@ Mensaje:
 
 Respuesta: 
 
-> 
+> El fallo de asociación del WLC (WLC 3504) con el Access Point (LAP 3702i) y la consecuente falta de conexión DHCP en los dispositivos móviles se debió a las siguientes posibles causas principales identificadas durante las pruebas:Descarte de tráfico CAPWAP en Capa 2 (Error ICMP Destination Unreachable): Al revisar el modo simulación, noto que los paquetes CAPWAP del LAP se descartaban en el switch SW1_Intranet. Esto ocurrie inicialmente por un desajuste en los modos de puerto:Enlace WLC-Switch: Si el puerto de SW1_Intranet no estaba configurado explícitamente como enlace troncal (switchport mode trunk), el switch descartaba el tráfico destinado a transportar múltiples VLANs (35 e internal 80).Puerto del LAP: El puerto en SW2_Intranet debía configurarse en modo acceso (switchport mode access) y asignarse a la VLAN 99 de administración (switchport access vlan 99) para estar en el mismo dominio de broadcast que la IP de gestión del WLC (172.21.9.2).   Enlaces Inter-Switch: Los enlaces troncales entre SW1 y SW2 debían permitir el paso del tráfico etiquetado de la VLAN 99.Limitaciones de emulación en Cisco Packet Tracer: A pesar de haber validado que toda la configuración lógica en la CLI y la asignación manual de IP en la GUI eran teóricamente correctas, el simulador puede presentar bugs documentados en la negociación de túneles CAPWAP. Al intentar ingresar a menús avanzados del WLC, el software arroja la alerta "This feature is not supported in Packet Tracer", lo que confirma que el motor del simulador bloquea o no procesa adecuadamente la sincronización final entre el controlador y el AP.
 
 
 ***
@@ -486,7 +483,7 @@ Respuesta:
 
 ### Qué análisis tuvimos al respecto frente a la ayuda de la IA?
 
-Nosotros ya teníamos conocimientos previos vistos en clase sobre algunos temas de configuración por comandos, sin embargo no lo teniamos muy familiarizado a la hora de la practica, por lo que la IA nos ayudo mucho a terminar de sentar esas bases de configuración para este laboratior. Adicionalmente con el problema que tuvimos con el WLC intentamos muchas de las cosas que nos llego a recomendar sin embargo no dimos con el chiste y no pudimos realizar el proceso de forma correcta, por lo que el diagnostico que nos dió nos ayudo para las futuras configuraciones estar más pendiente al respecto y buscar soluciones a la hora de este tipo de problemas.
+Nosotros ya teníamos conocimientos previos vistos en clase sobre algunos temas de configuración por comandos, sin embargo no lo teniamos muy familiarizado a la hora de la practica, por lo que la IA nos ayudo mucho a terminar de sentar esas bases de configuración para este laboratior. Adicionalmente con el problema que tuvimos con el WLC intentamos muchas de las cosas que nos llego a recomendar sin embargo no dimos con el chiste y no pudimos realizar el proceso de forma correcta, por lo que el diagnostico que nos dió nos da más o menos una idea, sin embargo intentamos hacer las solcuiones que logramos identificar y aún así siguio sin funcionar.
 
 
 
